@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src data:; base-uri 'none'; form-action 'none'">
+<link rel="stylesheet" href="xterm.css">
+<style>
+:root { color-scheme: dark; background:#101d2c }
+* { box-sizing:border-box }
+html,body { margin:0; height:100%; overflow:hidden }
+#terminal { width:100%; height:100%; padding:11px 4px 8px 15px }
+.xterm-viewport::-webkit-scrollbar { width:8px }
+.xterm-viewport::-webkit-scrollbar-thumb { border-radius:4px; background:rgba(158,189,219,.3) }
+.xterm .xterm-screen { outline:0 }
+</style>
+</head>
+<body>
+<div id="terminal" role="region" aria-label="SSH 交互终端"></div>
+<script src="xterm.js"></script>
+<script src="addon-fit.js"></script>
+<script src="addon-search.js"></script>
+<script src="terminal.js"></script>
+</body></html>
